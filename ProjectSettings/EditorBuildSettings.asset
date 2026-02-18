@@ -6,8 +6,14 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
+    path: Assets/Scenes/Nivel.unity
+    guid: ebfc3146ff7822242b65eeb35b29494e
+  - enabled: 1
+    path: Assets/Scenes/Pantalla derrota.unity
+    guid: 6dc3407ff0f03df49905c3eea2c7ad0f
+  - enabled: 1
+    path: Assets/Scenes/Pantalla victoria.unity
+    guid: 801b1912c0fe70044a254d4cbf75afd0
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 3590b91b4603b465dbb4216d601bff33, type: 3}
   m_UseUCBPForAssetBundles: 0

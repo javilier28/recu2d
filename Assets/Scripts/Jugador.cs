@@ -55,7 +55,17 @@ Destroy(collision.gameObject);
 if (collision.transform.CompareTag("SueloMuerte") ||
 collision.transform.CompareTag("Enemigo"))
 {
-SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    FindObjectOfType<GameManager>().QuitarVida();
+
 }
+if (collision.transform.CompareTag("Meta"))
+{
+SceneManager.LoadScene(2);
+}
+if (collision.transform.CompareTag("EasterEgg"))
+{
+     FindObjectOfType<GameManager>().SumarVida();
+     Destroy(collision.gameObject);
+        }
 }
 }

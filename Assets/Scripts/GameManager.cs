@@ -40,4 +40,10 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    public void SumarVida()
+    {
+        vida++;
+        textoVidaValor.text = vida.ToString();
+
+}
 }

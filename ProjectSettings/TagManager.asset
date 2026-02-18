@@ -6,6 +6,9 @@ TagManager:
   tags:
   - jugador
   - zanahoria
+  - SueloMuerte
+  - Enemigo
+  - Meta
   layers:
   - Default
   - TransparentFX
