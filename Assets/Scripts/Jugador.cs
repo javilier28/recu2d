@@ -47,9 +47,15 @@ radioEsferaTocaSuelo, layerSuelo);
 }
 private void OnTriggerEnter2D(Collider2D collision)
 {
-if (collision.transform.CompareTag("Zanahoria")) 
+if (collision.transform.CompareTag("zanahoria")) 
 {
+FindObjectOfType<GameManager>().SumarPuntos();
 Destroy(collision.gameObject);
+}
+if (collision.transform.CompareTag("SueloMuerte") ||
+collision.transform.CompareTag("Enemigo"))
+{
+SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
 }
 }
 }
